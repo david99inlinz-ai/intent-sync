@@ -1,0 +1,8 @@
+{
+  "scope": "example-notebook",
+  "status": "ready",
+  "baseline": {"page-a": "v1", "page-b": "v4", "page-c": "v1"},
+  "local": {"page-c": "v2"},
+  "peer": {"page-a": "v1", "page-b": "v4", "page-c": "v1"},
+  "intent": {"page-b": "v4"}
+}
